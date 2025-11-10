@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Показать пароль</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
+    crossorigin="anonymous"
+  />
+</head>
+<body>
+  <form class="password-form" id="passwordForm">
+    <label class="input-wrapper">
+      Ввести пароль
+      <input type="password" id="password1" required />
+      <i class="fas fa-eye icon-password" data-target="password1"></i>
+    </label>
+
+    <label class="input-wrapper">
+      Подтвердить пароль
+      <input type="password" id="password2" required />
+      <i class="fas fa-eye icon-password" data-target="password2"></i>
+    </label>
+
+    <p id="error" class="error-message"></p>
+
+    <button type="submit" class="btn">Подтвердить</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

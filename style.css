@@ -1,0 +1,40 @@
+.password-form {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  gap: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-wrapper input {
+  padding: 10px;
+  padding-right: 35px;
+  font-size: 14px;
+}
+
+.input-wrapper i {
+  position: absolute;
+  right: 10px;
+  top: 35px;
+  color: grey;
+  cursor: pointer;
+}
+
+.btn {
+  width: 150px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin: 0;
+  height: 18px;
+}
